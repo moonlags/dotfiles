@@ -16,6 +16,8 @@ alias ll='ls -lah'
 alias grep='grep --color=auto'
 alias v='nvim'
 
+alias ssh="TERM=linux ssh"
+
 if ! shopt -oq posix; then
   if [ -f /usr/share/bash-completion/bash_completion ]; then
     . /usr/share/bash-completion/bash_completion
